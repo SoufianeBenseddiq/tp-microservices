@@ -1,0 +1,11 @@
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\config\RestClientConfig.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\config\RestTemplateConfig.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\controller\RegistrationController.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\dto\AcademicCourse.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\dto\AcademicStudent.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\dto\EligibilityResponse.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\dto\RegistrationRequest.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\entity\Registration.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\RegistrationServiceApplication.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\repository\RegistrationRepository.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\registration-service\src\main\java\ma\ensa\registration\service\RegistrationService.java

@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: academic-service
+              uri: lb://academic-service
+              predicates:
+                - Path=/api/academic/**
+
+            - id: registration-service
+              uri: lb://registration-service
+              predicates:
+                - Path=/api/registrations/**
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/

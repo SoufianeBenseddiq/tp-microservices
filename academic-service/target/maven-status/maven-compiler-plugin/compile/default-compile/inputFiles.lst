@@ -1,0 +1,16 @@
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\AcademicServiceApplication.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\controller\AcademicController.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\dto\CourseRequest.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\dto\EligibilityResponse.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\dto\GradeRequest.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\dto\Requests.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\dto\StudentRequest.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\entity\Course.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\entity\CoursePrerequisite.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\entity\Grade.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\entity\Student.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\repository\CoursePrerequisiteRepository.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\repository\CourseRepository.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\repository\GradeRepository.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\repository\StudentRepository.java
+C:\Users\soufi\Documents\ENSA-GI-2ND\S5\java\7-microservices\smart_ecole\academic-service\src\main\java\ma\ensa\academic\service\AcademicService.java

@@ -1,0 +1,78 @@
+
+x-eureka-client: &eureka-client
+  EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: http://naming-registry:8761/eureka/
+  EUREKA_INSTANCE_PREFERIPADDRESS: "true"
+
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: smart-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root}
+    ports:
+      - "3307:3306"   
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-p${MYSQL_ROOT_PASSWORD:-root}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  naming-registry:
+    build: ./naming-registry
+    container_name: naming-registry
+    ports:
+      - "8761:8761"
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8761/actuator/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 20s
+
+  academic-service:
+    build: ./academic-service
+    container_name: academic-service
+    environment:
+      <<: *eureka-client
+      DB_URL: jdbc:mysql://mysql:3306/tp-ms-academic-service?createDatabaseIfNotExist=true&serverTimezone=UTC
+      DB_USERNAME: root
+      DB_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root}
+    ports:
+      - "8081:8081"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      naming-registry:
+        condition: service_healthy
+
+  registration-service:
+    build: ./registration-service
+    container_name: registration-service
+    environment:
+      <<: *eureka-client
+      DB_URL: jdbc:mysql://mysql:3306/tp-ms-registration-service?createDatabaseIfNotExist=true&serverTimezone=UTC
+      DB_USERNAME: root
+      DB_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root}
+    ports:
+      - "8082:8082"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      naming-registry:
+        condition: service_healthy
+
+  gateway:
+    build: ./gateway
+    container_name: gateway
+    environment:
+      <<: *eureka-client
+    ports:
+      - "8080:8080"
+    depends_on:
+      naming-registry:
+        condition: service_healthy
+
+volumes:
+  mysql-data:
